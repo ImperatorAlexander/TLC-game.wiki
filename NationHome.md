@@ -3,7 +3,7 @@
 * [Soleriad Coalition](SoleriadHome)
 * [Neo-Solerium](SoleriumHome)
 * [The Lunochi](LunochiHome)
-* [</Teardrops>](TeardropHome)
+* ['</Teardrops>'](TeardropHome)
 * [The Imperium](ImperiumHome)
 * [Angelidom](AngelHome)
 * [Global Earth Alliance](GEAHome)
