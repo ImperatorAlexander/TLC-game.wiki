@@ -4,10 +4,11 @@ TLC stands for The Legacy Chronicles, the working title for this game. This game
 # Storyline
 
 # Game Building
-* Nations
-* Player Character
-* Soldiers
-* Weapons and Armor
-* Ships
-* Technology
-* History
+* [Nations](NationHome)
+* [Player Character](PCHome)
+* [Soldiers](SoldierHome)
+* [Weapons](WeaponHome)
+* [Armor](ArmorHome)
+* [Ships](ShipHome)
+* [Technology](TechHome)
+* [History](HistoryHome)
