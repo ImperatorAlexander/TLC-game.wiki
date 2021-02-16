@@ -5,6 +5,7 @@ TLC stands for The Legacy Chronicles, the working title for this game. This game
 
 # Game Building
 * [Nations](NationHome)
+* [Ethnicities](EthnicityHome)
 * [Player Character](PCHome)
 * [Soldiers](SoldierHome)
 * [Weapons](WeaponHome)
