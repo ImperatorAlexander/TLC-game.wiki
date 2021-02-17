@@ -8,6 +8,6 @@ Out of combat, none of these skills are really used. Your success in convincing 
 
 There are 3 types of skill tree: Combat, Field Officer, and Officer. Your character can use all 3, while soldiers you command use Combat by default, but can expand into the Field Officer skill tree. The Combat Skill Tree is the most diverse with 14 classes and 28 subclasses. Field Officer and Officer are far more linear and focus on increasing the combat abilities of others instead of yourself.
 
-[Combat Skill Tree](CS Tree)
-[Field Officer Skill Tree](FOS Tree)
-[Officer Skill Tree](OS Tree)
+[ Combat Skill Tree ]( CS Tree )
+[ Field Officer Skill Tree ]( FOS Tree )
+[ Officer Skill Tree ]( OS Tree )
