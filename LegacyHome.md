@@ -15,7 +15,7 @@ Bluebloods have been at the wrong end of the stick for nearly the entirety of th
 Having survived the disaster that was the fall of Solerium, Survivors carry shared experiences of resisting even the most deadly of circumstances. These memories help Survivors avoid potentially fatal injury: they gain a boost to constitution. This Legacy is found most commonly among the Soleriad Coalition and Neo-Solerium.
 
 ## Revivers
-Revivers come from a line of people untouched by the ravages of the First Great War. As such, their line holds memories of the first true Riftward empire: they gain one extra level of leadership. This Legacy is found most commonly among the Soleriad Coalition and Neo-Solerium.
+Revivers come from a line of people untouched by the ravages of the First Great War. As such, their line holds memories of the first true Riftward empire: they gain a weaker, single-target version of Iron Leader called Inspire. This Legacy is found most commonly among the Soleriad Coalition and Neo-Solerium.
 
 ## Believers
 Descended from Utopian scientists and engineers who discovered the Angelic Ruins, the Believers built an entire worship system upon the Angels. Their discovery and harnessing of basic Angelic technology led them to invest deeply into hit-and-run tactics. The Lunochi being the second longest continuous nation in the Galaxy, these hit-and-run tactics are burned into their souls: Believers get a boost to Speed. They are most commonly found in the Lunochi.
