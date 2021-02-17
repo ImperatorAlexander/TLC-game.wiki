@@ -37,3 +37,43 @@ Allow for a second overwatch shot if the first one hits.
 
 **Boosted Firepower**
 All critical damage is boosted. Damage boost is scaled of Power.
+
+# Arthurian Empath
+
+![](https://lh3.googleusercontent.com/-tDqDmP0azTo/YC2cFYNd76I/AAAAAAAARP8/3a9TB86QqYM5Cp9FHS1bYxlK6EIuWgNMgCK8BGAsYHg/s0/2021-02-17.png)
+
+**Environmental Sympathy**
+Add +10 defense to everyone in a 5 square radius. 2 uses per mission.
+
+**Equilibrium** 
+Add +10 to the next attack of one friendly unit you can see not including yourself. 2 turn cooldown.
+
+**Shape of the Field**
+Show a portion of the battlefield for 3 turns. 3 turn cooldown.
+
+**Forceful Empathy**
+When you or an adjacent ally are hit, you can reflect half of the damage back rounded down, min 1. 2 turn cooldown.
+
+**Singing Weapons**
+All weapons you use gain +10 to hit.
+
+**Rising Tension**
+Contest between your Power and enemy Will. On success, reduce Will by 30 for the next 2 turns. 4 turn cooldown.
+
+**Breathless Moment**
+Contest between your power and enemy Will. ON success, freeze the target for a turn. 3 turn cooldown.
+
+**Intuitive Medicine**
+All medkit uses restore +2 health
+
+**Natural Contentment**
+Contest between your power and friendly Will. On success, remove all negative mental effects. 3 turn cooldown.
+
+**Winds of Fate**
+Gain one extra use of Environmental Sympathy and it provides +15 defense.
+
+**Blessed Grace**
+Stop a friendly you can see from bleeding out. 2 uses per mission.
+
+**Green Shaman**
+Sacrifice three of your health to stabilize a dead friendly you can see. Once per mission.
